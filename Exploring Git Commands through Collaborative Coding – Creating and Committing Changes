@@ -1,8 +1,8 @@
 ## 2. Exploring Git Commands through Collaborative Coding – Creating and Committing Changes
 
 ```bash
-git config --global user.name "ChiragBorse"
-git config --global user.email "chiragkborse@gmail.com"
+git config --global user.name "UserName"
+git config --global user.email "UserName@gmail.com"
 
 mkdir commit-demo
 cd commit-demo
