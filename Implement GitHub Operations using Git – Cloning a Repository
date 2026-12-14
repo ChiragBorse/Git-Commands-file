@@ -1,0 +1,16 @@
+## 4. Implement GitHub Operations using Git – Cloning a Repository
+
+```bash
+git config --global user.name "UserName"
+git config --global user.email "UserName@gmail.com"
+
+cd ~
+mkdir d1
+cd d1
+
+git clone [https://github.com/UserName/Python-Programs.git](https://github.com/UserName/Python-Programs.git)
+cd Python-Programs
+ls -la
+git remote -v
+git status
+```
