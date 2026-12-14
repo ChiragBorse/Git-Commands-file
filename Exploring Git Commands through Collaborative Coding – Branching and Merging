@@ -1,0 +1,27 @@
+## 3. Exploring Git Commands through Collaborative Coding – Branching and Merging
+
+```bash
+git config --global user.name "UserName"
+git config --global user.email "UserName@gmail.com"
+
+mkdir c1
+cd c1
+git init
+
+touch demo.txt
+git add .
+git commit -m "initial commit"
+git branch -M main
+
+git branch b1
+git checkout b1
+touch index.html
+git add .
+git commit -m "added index.html"
+
+git checkout main
+git merge b1
+ls
+```
+
+---
