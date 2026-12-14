@@ -1,0 +1,25 @@
+## 7. Demonstrate a Practical on Version Control Tools
+
+```bash
+git config --global user.name "ChiragBorse"
+git config --global user.email "chiragkborse@gmail.com"
+
+mkdir g1
+cd g1
+git init
+
+echo "version 1: hello" > file3.txt
+git add .
+git commit -m "first"
+
+echo "version 2: updated" >> file3.txt
+git add .
+git commit -m "second"
+
+echo "version 3: final" >> file3.txt
+git diff
+git add .
+git commit -m "third"
+
+git log --oneline
+```
