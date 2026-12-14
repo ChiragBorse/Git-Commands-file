@@ -1,0 +1,27 @@
+## 5. Implement GitHub Operations using Git – Making Changes and Creating a Branch
+
+```bash
+git config --global user.name "ChiragBorse"
+git config --global user.email "chiragkborse@gmail.com"
+
+cd ~
+mkdir branch-demo
+cd branch-demo
+git clone [https://github.com/ChiragBorse/Avina.git](https://github.com/ChiragBorse/Avina.git)
+cd Avina
+
+git branch
+git checkout -b feature-branch
+
+echo "New feature added on branch" > feature.txt
+git status
+git add .
+git commit -m "Added feature.txt on feature-branch"
+
+git push -u origin feature-branch
+
+git branch -a
+git log --oneline --graph --all
+```
+
+---
