@@ -1,0 +1,48 @@
+Steps:-
+
+1. Open Docker (delete if exist).
+
+2. Open Gitbash.
+
+- mkdir docker-webapp
+-pwd (if above folder already exist then delete it and again create same name folder)
+
+-cd docker-webapp
+-touch index.html
+-notepad index.html
+
+#Write this below code on notepad and then save it and cut screen of notepad later on.
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Docker Web App</title>
+</head>
+<body>
+  <h1>Hello, Docker!</h1>
+  <p>This is a sample web application running in Docker.</p>
+</body>
+</html>
+
+
+#then go gitbash again command
+
+-touch Dockerfile
+-notepad Dockerfile
+
+#Write this below code on notepad and then save it and cut screen of notepad later on.
+
+
+FROM nginx
+COPY index.html /usr/share/nginx/html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]
+
+#then go gitbash again command
+
+-docker build -t mywebapp .
+-docker run -d -p 8080:80 mywebapp
+
+#Open Google chrome
+-http://localhost:8080
+
