@@ -1,0 +1,19 @@
+## 6. Implement GitHub Operations using Git – Push/Pull Changes to GitHub
+
+```bash
+git config --global user.name "UserName"
+git config --global user.email "UserName@gmail.com"
+
+mkdir c2
+cd c2
+git init
+
+touch Mahive.txt
+git add .
+git commit -m "Initial commit"
+
+git remote add origin [https://github.com/UserName/Avina.git](https://github.com/UserName/Avina.git)
+git branch -M main
+git push -u origin main
+
+git pull origin main
