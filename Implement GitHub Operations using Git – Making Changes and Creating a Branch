@@ -1,13 +1,13 @@
 ## 5. Implement GitHub Operations using Git – Making Changes and Creating a Branch
 
 ```bash
-git config --global user.name "ChiragBorse"
-git config --global user.email "chiragkborse@gmail.com"
+git config --global user.name "UserName"
+git config --global user.email "UserName@gmail.com"
 
 cd ~
 mkdir branch-demo
 cd branch-demo
-git clone [https://github.com/ChiragBorse/Avina.git](https://github.com/ChiragBorse/Avina.git)
+git clone [https://github.com/UserName/Avina.git](https://github.com/UserName/Avina.git)
 cd Avina
 
 git branch
