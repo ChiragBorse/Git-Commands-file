@@ -1,0 +1,14 @@
+## 1. Exploring Git Commands through Collaborative Coding – Setting Up Git Repository
+
+```bash
+git config --global user.name "ChiragBorse"
+git config --global user.email "chiragkborse@gmail.com"
+git config --list
+
+mkdir collaborative-project
+cd collaborative-project
+git init
+git status
+```
+
+---
