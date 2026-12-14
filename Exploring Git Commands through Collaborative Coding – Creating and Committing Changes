@@ -1,0 +1,26 @@
+## 2. Exploring Git Commands through Collaborative Coding – Creating and Committing Changes
+
+```bash
+git config --global user.name "ChiragBorse"
+git config --global user.email "chiragkborse@gmail.com"
+
+mkdir commit-demo
+cd commit-demo
+git init
+
+touch demo.txt
+git status
+git add .
+git status
+git commit -m "Initial commit with demo.txt"
+
+echo "Added line inside demo.txt" > demo.txt
+git status
+git add .
+git commit -m "Updated demo.txt content"
+
+git log --oneline
+git status
+```
+
+---
